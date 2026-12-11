@@ -1,0 +1,11 @@
+{
+ "_note": "Invented. One person's month, written once.",
+ "month": "2026-12",
+ "eats": "mostly vegetarian, fish once or twice a week, cooks for one, 30 minutes on a weeknight",
+ "avoid": {
+  "dairy": ["milk", "cheddar", "feta", "parmesan", "butter", "cream", "yogurt", "ice cream"],
+  "added sugar": ["honey", "jam", "ketchup", "sweet chili sauce"]
+ },
+ "pantry_always": ["olive oil", "salt", "black pepper", "garlic", "rice", "pasta", "dried chili flakes", "soy sauce"],
+ "max_missing": 2
+}

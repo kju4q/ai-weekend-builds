@@ -1,0 +1,46 @@
+{
+ "_note": "Invented. Three questions and the steps a good explanation needs. The model's steps will be worded differently: the check is the count (plus or minus one) and that each listed idea appears somewhere.",
+ "questions": [
+  {
+   "id": "hashmap",
+   "question": "How does a hash map find a key so fast?",
+   "expected_steps": 4,
+   "ideas": [
+    "the key goes through a hash function and comes out as a number",
+    "that number modulo the bucket count picks one bucket",
+    "two keys can land in the same bucket, which is a collision",
+    "inside the bucket, compare keys until the right one is found"
+   ],
+   "example_check_question": "If the table has 8 buckets and the key hashes to 21, which bucket does it go in?",
+   "example_check_answer": "5"
+  },
+  {
+   "id": "moon",
+   "question": "Why does the moon have phases?",
+   "expected_steps": 5,
+   "ideas": [
+    "the sun always lights exactly half of the moon",
+    "the moon goes around the earth about every 29.5 days",
+    "from earth we see some of the lit half and some of the dark half",
+    "new moon: the moon is between the earth and the sun, we see the dark half",
+    "full moon: the moon is on the far side of the earth, we see the lit half"
+   ],
+   "example_check_question": "At new moon, is the moon closer to the sun than the earth is, or further away?",
+   "example_check_answer": "closer"
+  },
+  {
+   "id": "gradient",
+   "question": "How does gradient descent find the bottom of a curve?",
+   "expected_steps": 5,
+   "ideas": [
+    "start at any point on the curve",
+    "the slope at that point says which way is downhill",
+    "take a step against the slope, sized by the learning rate",
+    "repeat: the steps shrink as the curve flattens near the bottom",
+    "a learning rate that is too big overshoots and bounces"
+   ],
+   "example_check_question": "If the slope where you stand is positive, do you step left or right?",
+   "example_check_answer": "left"
+  }
+ ]
+}

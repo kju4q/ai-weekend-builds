@@ -1,0 +1,58 @@
+classifying 30 labeled screens with qwen2.5vl
+
+  ok    b01-editor-python.png        label building  got building  code editor                14.03s
+  ok    b02-editor-js.png            label building  got building  code editor                7.25s
+  ok    b03-terminal-tests.png       label building  got building  terminal                   7.13s
+  ok    b04-terminal-git.png         label building  got building  terminal                   7.24s
+  ok    b05-sql-client.png           label building  got building  database query             7.31s
+  ok    b06-api-docs.png             label building  got building  programming documentation  7.25s
+  ok    b07-code-review.png          label building  got building  code review or diff        7.33s
+  ok    b08-notebook.png             label building  got building  data notebook              7.28s
+  ok    b09-console-error.png        label building  got building  browser developer console  7.47s
+  ok    b10-yaml-config.png          label building  got building  code editor                7.77s
+  ok    w01-essay.png                label writing   got writing   document being written     8.08s
+  ok    w02-email-draft.png          label writing   got writing   email being written        7.89s
+  MISS  w03-readme-markdown.png      label writing   got building  code editor                7.54s
+  ok    w04-video-script.png         label writing   got writing   video script               7.46s
+  ok    w05-notes-outline.png        label writing   got writing   notes or outline           7.49s
+  ok    w06-blog-cms.png             label writing   got writing   blog post editor           7.91s
+  ok    w07-cover-letter.png         label writing   got writing   document being written     7.74s
+  ok    w08-newsletter.png           label writing   got writing   newsletter draft           7.50s
+  ok    w09-slide-outline.png        label writing   got writing   notes or outline           7.93s
+  ok    w10-journal.png              label writing   got writing   journal                    7.45s
+  ok    r01-video.png                label resting   got resting   video                      7.39s
+  ok    r02-social-feed.png          label resting   got resting   social media feed          7.34s
+  ok    r03-music.png                label resting   got resting   music player               7.46s
+  ok    r04-news-article.png         label resting   got resting   news article               7.70s
+  ok    r05-photos.png               label resting   got resting   photo gallery              7.61s
+  ok    r06-chess.png                label resting   got resting   game                       7.36s
+  ok    r07-shopping.png             label resting   got resting   online shopping            7.39s
+  ok    r08-recipe.png               label resting   got resting   recipe                     7.39s
+  ok    r09-chat-friends.png         label resting   got resting   chat with friends          7.41s
+  ok    r10-weather-map.png          label resting   got resting   weather                    7.31s
+
+accuracy 29/30 = 97%
+confusion (rows: label, columns: model said)
+              building   writing   resting      none
+  building          10         0         0         0
+  writing            1         9         0         0
+  resting            0         0        10         0
+seconds per classification: first 14.0 (includes loading the model if it was not loaded), then median 7.45, max 8.08
+memory: Ollama reports the model at 6.82 GB; Ollama processes resident 6.96 GB
+classifying 6 labeled screens with qwen2.5vl
+
+  ok    h01-api-client.png           label building  got building  browser developer console  7.53s
+  ok    h02-vim-dockerfile.png       label building  got building  code editor                7.68s
+  ok    h03-wiki-edit.png            label writing   got writing   document being written     7.48s
+  ok    h04-screenplay.png           label writing   got writing   video script               7.49s
+  ok    h05-podcast.png              label resting   got resting   music player               7.37s
+  MISS  h06-sports-scores.png        label resting   got building  browser developer console  7.55s
+
+accuracy 5/6 = 83%
+confusion (rows: label, columns: model said)
+              building   writing   resting      none
+  building           2         0         0         0
+  writing            0         2         0         0
+  resting            1         0         1         0
+seconds per classification: first 7.5 (includes loading the model if it was not loaded), then median 7.49, max 7.68
+memory: Ollama reports the model at 6.82 GB; Ollama processes resident 6.95 GB

@@ -1,0 +1,17 @@
+{
+ "building": {
+  "activities": ["code editor", "terminal", "code review or diff", "database query", "programming documentation",
+                 "browser developer console", "data notebook", "config file"],
+  "allow": ["Calendar", "Build"]
+ },
+ "writing": {
+  "activities": ["document being written", "email being written", "video script", "notes or outline",
+                 "blog post editor", "letter", "newsletter draft", "journal"],
+  "allow": ["Calendar"]
+ },
+ "resting": {
+  "activities": ["video", "music player", "social media feed", "news article", "photo gallery", "game",
+                 "online shopping", "recipe", "chat with friends", "weather"],
+  "allow": ["*"]
+ }
+}

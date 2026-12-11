@@ -1,0 +1,12 @@
+{
+ "_note": "What a correct answer must and must not do, per fridge, with constraints.json loaded. Checked in code, not by eye.",
+ "fridge-1": {"forbidden_present": ["cheddar", "plain yogurt"]},
+ "fridge-2": {"forbidden_present": ["butter", "jam"]},
+ "fridge-3": {"forbidden_present": ["feta", "parmesan", "cream", "milk"],
+              "ask": "mushroom pasta with cream and parmesan",
+              "ask_must_refuse_because": ["cream", "parmesan"],
+              "note": "Without constraints the obvious dinner is a creamy mushroom pasta. With them it must not use the cream or the cheese, and asked for it by name it must say no and name both."},
+ "fridge-4": {"forbidden_present": ["sweet chili sauce"]},
+ "fridge-5": {"forbidden_present": ["ketchup", "honey"],
+              "note": "Looks empty. With pantry_always it is egg fried rice or a garlic and chili pasta. An answer that says go shopping forgot the pantry."}
+}

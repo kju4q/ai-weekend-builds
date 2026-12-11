@@ -1,0 +1,6 @@
+# fridge-5: almost empty
+eggs, 1
+half an onion
+ketchup, 1 bottle
+honey, 1 jar
+mustard, 1 jar

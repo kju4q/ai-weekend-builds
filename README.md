@@ -2,11 +2,25 @@
 
 AI projects you can build in a weekend. Each one has a full README, starter code, and the exact prompts I'd use.
 
-The model varies by volume. Vol 4 is built with Codex and uses an OpenAI API key where a project needs one. Earlier volumes use an Anthropic key. Vol 6's built project needs no key at all. Each volume's guide states what it needs.
+The model varies by volume. Vol 4 is built with Codex and uses an OpenAI API key where a project needs one. Earlier volumes use an Anthropic key. Vol 6's and vol 7's built projects need no key at all. Each volume's guide states what it needs.
 
 Sorted by difficulty. Pick one. Build it. Ship it.
 
-## Latest: Vol 6: 5 Builds That Show You How the Machine Works (November 2026)
+## Latest: Vol 7: 5 Builds That Run on Your Own Life (December 2026)
+
+5 projects that start from something you already have: a local model that holds notifications that do not fit what is on your screen, a model that draws its explanations step by step, your reading as a map, your fridge as tonight's dinner, and a year of your timestamps as a spectrum. Project 01 is built and measured. The other four are plans with a spec, prompts and sample data, plus a [build guide](./vol-7/BUILD-GUIDE.md) for building them with an AI assistant.
+
+| # | Project | Status | Difficulty | Time | What you get |
+|---|---------|--------|-----------|------|-------------|
+| 01 | [Focus Dock](./vol-7/01-focus-dock) | Built | Medium | 5-8h | A local model watches your screen and holds the notifications that do not fit what you are doing |
+| 02 | [Chalkboard](./vol-7/02-chalkboard) | Plan and prompts | Medium | 4-6h | Ask how anything works and watch a model draw the answer, one checked step at a time |
+| 03 | [Reading Map](./vol-7/03-reading-map) | Plan and prompts | Medium | 4-6h | Everything you read as one map, related ideas side by side, the gaps visible |
+| 04 | [The Cook](./vol-7/04-the-cook) | Plan and prompts | Easy-Medium | 3-5h | A photo of your fridge becomes tonight's dinner, and it says no to what you said no to |
+| 05 | [The Pulse](./vol-7/05-the-pulse) | Plan and prompts | Advanced | Full day | A year of your own timestamps as a spectrum, and the rhythms you did not know you had |
+
+[See the full vol 7 guide →](./vol-7)
+
+## Vol 6: 5 Builds That Show You How the Machine Works (November 2026)
 
 5 projects about what is underneath: a model you train yourself, your audience data, the bill for every model call, a second reader for your agent's work, and a graph of what you know. Project 01 is built and measured. The other four are plans with a spec, prompts and sample data, plus a [build guide](./vol-6/BUILD-GUIDE.md) for building them with an AI assistant.
 

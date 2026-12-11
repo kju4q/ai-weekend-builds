@@ -1,0 +1,66 @@
+focus dock: replaying sample-data/screens every 10.0s with qwen2.5vl, dry run (nothing is posted). Ctrl-C to stop.
+[17:20:02] building                   code editor                 9.9s  held 0  b01-editor-python.png
+[17:20:10] building                   code editor                 7.5s  held 0  b02-editor-js.png
+[17:20:20] building                   terminal                    7.6s  held 0  b03-terminal-tests.png
+  HOLD  Messages: Jonas: are you coming saturday?  (not for building)
+[17:20:30] building                   terminal                    7.4s  held 1  b04-terminal-git.png
+[17:20:40] building                   database query              7.4s  held 1  b05-sql-client.png
+  PASS  Build: shopfront: deploy passed on main
+[17:20:50] building                   programming documentation   7.5s  held 1  b06-api-docs.png
+[17:21:00] building                   code review or diff         7.5s  held 1  b07-code-review.png
+  HOLD  Mail: Your receipt from Paperleaf  (not for building)
+[17:21:10] building                   data notebook               7.4s  held 2  b08-notebook.png
+  HOLD  Pictogram: marisol.cooks liked your photo  (not for building)
+[17:21:20] building                   browser developer console   7.5s  held 3  b09-console-error.png
+[17:21:30] building                   code editor                 7.5s  held 3  b10-yaml-config.png
+  PASS  Calendar: Standup in 10 minutes
+[17:21:40] building (saw resting)     video                       7.4s  held 3  r01-video.png
+[17:21:50] resting                    social media feed           7.6s  held 0  r02-social-feed.png
+  RELEASE 3 held during building, now resting:
+    17:20:20  Messages: Jonas: are you coming saturday?
+    17:21:00  Mail: Your receipt from Paperleaf
+    17:21:10  Pictogram: marisol.cooks liked your photo
+  PASS  Mail: Priya Natarajan: Re: chapter four
+[17:22:00] resting                    music player                7.6s  held 0  r03-music.png
+[17:22:10] resting                    news article                7.5s  held 0  r04-news-article.png
+  PASS  News: The city's oldest bakery turns 95
+[17:22:20] resting                    photo gallery               7.5s  held 0  r05-photos.png
+[17:22:30] resting                    game                        7.4s  held 0  r06-chess.png
+  PASS  Messages: Mum: call me when you're free
+[17:22:40] resting                    online shopping             7.5s  held 0  r07-shopping.png
+  PASS  Bank: Card payment of 24.00 at Hearthware
+[17:22:50] resting                    recipe                      7.5s  held 0  r08-recipe.png
+[17:23:00] resting                    chat with friends           7.6s  held 0  r09-chat-friends.png
+  PASS  Build: shopfront: test job failed on feature/cart
+[17:23:10] resting                    weather                     7.6s  held 0  r10-weather-map.png
+[17:23:20] resting (saw writing)      document being written      8.1s  held 0  w01-essay.png
+  PASS  Pictogram: 3 new followers
+[17:23:30] writing                    email being written         7.6s  held 0  w02-email-draft.png
+[17:23:40] writing (saw building)     code editor                 7.6s  held 0  w03-readme-markdown.png
+  HOLD  Messages: Weekend crew: 10am at the fountain then  (not for writing)
+[17:23:50] writing                    video script                7.6s  held 1  w04-video-script.png
+[17:24:00] writing                    notes or outline            7.7s  held 1  w05-notes-outline.png
+  HOLD  Mail: Halden Studio: thanks for applying  (not for writing)
+[17:24:10] writing                    blog post editor            7.7s  held 2  w06-blog-cms.png
+  PASS  Calendar: Dentist tomorrow at 9:00
+[17:24:20] writing                    document being written      7.8s  held 2  w07-cover-letter.png
+[17:24:30] writing                    newsletter draft            7.6s  held 2  w08-newsletter.png
+  HOLD  News: Weekend forecast: rain Saturday, sun Sunday  (not for writing)
+[17:24:40] writing                    notes or outline            7.6s  held 3  w09-slide-outline.png
+[17:24:50] writing                    journal                     7.6s  held 3  w10-journal.png
+
+summary
+  minutes              5.0
+  screenshots          30
+  mode_changes         2
+  passed               9
+  held                 6
+  released_batches     1
+  released             3
+  still_held           3
+  first_call_s         9.9
+  median_s             7.56
+  max_s                8.12
+  model_loaded_gb      6.82
+  ollama_rss_peak_gb   7.06
+  dock_rss_peak_mb     21.0

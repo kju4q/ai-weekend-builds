@@ -1,0 +1,10 @@
+{
+ "_note": "The senders that count as reading. Everything else in the inbox is skipped.",
+ "sources": [
+  "alerts@streetdesign.example",
+  "hello@smallweights.example",
+  "kitchen@crockandkettle.example",
+  "letters@nightshift.example",
+  "weekly@ledger.example"
+ ]
+}

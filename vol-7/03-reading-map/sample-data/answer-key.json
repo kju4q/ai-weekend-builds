@@ -1,0 +1,341 @@
+{
+ "_note": "Invented. The topic each item was written about. Bridge items were written about two topics on purpose. The gap is a pair of topics with no item about both.",
+ "items": {
+  "<r01@nightshift.example>": {
+   "title": "Why I stopped checking my sleep score",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 197
+  },
+  "<r02@nightshift.example>": {
+   "title": "The case for a boring bedtime",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 205
+  },
+  "<r03@nightshift.example>": {
+   "title": "What one week of no screens after ten did",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 193
+  },
+  "<r04@nightshift.example>": {
+   "title": "Naps, measured",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 204
+  },
+  "<r05@nightshift.example>": {
+   "title": "The bedroom thermostat experiment",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 180
+  },
+  "<r06@nightshift.example>": {
+   "title": "Caffeine has a longer tail than you think",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 189
+  },
+  "<r07@nightshift.example>": {
+   "title": "Waking up without an alarm for a month",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "sleep"
+   ],
+   "words": 208
+  },
+  "<r08@smallweights.example>": {
+   "title": "What fits in 16 GB of memory",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 182
+  },
+  "<r09@smallweights.example>": {
+   "title": "Quantization in plain words",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 178
+  },
+  "<r10@smallweights.example>": {
+   "title": "The first week running a model offline",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 204
+  },
+  "<r11@smallweights.example>": {
+   "title": "Tokens per second is not the number that matters",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 214
+  },
+  "<r12@smallweights.example>": {
+   "title": "Choosing a model by the task, not the leaderboard",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 178
+  },
+  "<r13@smallweights.example>": {
+   "title": "Why my laptop fan is a benchmark",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 180
+  },
+  "<r14@smallweights.example>": {
+   "title": "Context length costs memory",
+   "source": "Small Weights",
+   "topics": [
+    "local-ai"
+   ],
+   "words": 206
+  },
+  "<r15@streetdesign.example>": {
+   "title": "Protected lanes and who actually uses them",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 206
+  },
+  "<r16@streetdesign.example>": {
+   "title": "The four-minute rule for bike parking",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 220
+  },
+  "<r17@streetdesign.example>": {
+   "title": "Winter cycling in a northern city",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 190
+  },
+  "<r18@streetdesign.example>": {
+   "title": "Counting bikes at one junction for a year",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 187
+  },
+  "<r19@streetdesign.example>": {
+   "title": "Why painted lanes do not feel safe",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 220
+  },
+  "<r20@streetdesign.example>": {
+   "title": "School streets after one term",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 180
+  },
+  "<r21@streetdesign.example>": {
+   "title": "The cargo bike in a dense neighbourhood",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling"
+   ],
+   "words": 185
+  },
+  "<r22@crockandkettle.example>": {
+   "title": "My first sauerkraut, and the brine that saved it",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 217
+  },
+  "<r23@crockandkettle.example>": {
+   "title": "Kimchi on a weeknight",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 218
+  },
+  "<r24@crockandkettle.example>": {
+   "title": "What a sourdough starter needs from you",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 201
+  },
+  "<r25@crockandkettle.example>": {
+   "title": "Salt percentages, explained once",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 199
+  },
+  "<r26@crockandkettle.example>": {
+   "title": "Kombucha without the vinegar taste",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 210
+  },
+  "<r27@crockandkettle.example>": {
+   "title": "Fermenting hot sauce in a small kitchen",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 208
+  },
+  "<r28@crockandkettle.example>": {
+   "title": "Why my jar went soft",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation"
+   ],
+   "words": 179
+  },
+  "<r29@ledger.example>": {
+   "title": "The subscription audit",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 201
+  },
+  "<r30@ledger.example>": {
+   "title": "A budget with three numbers",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 199
+  },
+  "<r31@ledger.example>": {
+   "title": "Why I keep one month of rent in cash",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 196
+  },
+  "<r32@ledger.example>": {
+   "title": "Spending by mood, a month of notes",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 204
+  },
+  "<r33@ledger.example>": {
+   "title": "The cost of convenience food, added up",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 192
+  },
+  "<r34@ledger.example>": {
+   "title": "Paying yourself first, in practice",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 202
+  },
+  "<r35@ledger.example>": {
+   "title": "What an emergency fund is actually for",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "money"
+   ],
+   "words": 204
+  },
+  "<r36@smallweights.example>": {
+   "title": "A sleep tracker that never phones home",
+   "source": "Small Weights",
+   "topics": [
+    "sleep",
+    "local-ai"
+   ],
+   "words": 207
+  },
+  "<r37@ledger.example>": {
+   "title": "What running a model at home costs in electricity",
+   "source": "The Ledger Weekly",
+   "topics": [
+    "local-ai",
+    "money"
+   ],
+   "words": 198
+  },
+  "<r38@nightshift.example>": {
+   "title": "The commute that fixed my sleep",
+   "source": "The Night Shift Letter",
+   "topics": [
+    "cycling",
+    "sleep"
+   ],
+   "words": 203
+  },
+  "<r39@crockandkettle.example>": {
+   "title": "Sourdough as the cheapest hobby I have",
+   "source": "Crock and Kettle",
+   "topics": [
+    "fermentation",
+    "money"
+   ],
+   "words": 199
+  },
+  "<r40@streetdesign.example>": {
+   "title": "What a cargo bike saved us in a year",
+   "source": "Journal of Street Design",
+   "topics": [
+    "cycling",
+    "money"
+   ],
+   "words": 188
+  }
+ },
+ "bridges": [
+  "<r36@smallweights.example>",
+  "<r37@ledger.example>",
+  "<r38@nightshift.example>",
+  "<r39@crockandkettle.example>",
+  "<r40@streetdesign.example>"
+ ],
+ "gap": [
+  "fermentation",
+  "local-ai"
+ ]
+}
