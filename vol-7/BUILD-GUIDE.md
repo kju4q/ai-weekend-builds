@@ -131,8 +131,9 @@ dishonesty, it just has no way to know. The acceptance check is how you find
 out, and it only works if you wrote it before the code. If you write the check
 after seeing the output, you end up checking for what the code already does.
 
-That is also the idea behind project 04, the cook: a second reader with no
-stake in the first one's answer.
+That is also the idea behind project 04, the cook, where the code refuses the
+thing you said no to before the model ever answers, so the constraint can't be
+talked around.
 
 ## Commit messages that help later
 
